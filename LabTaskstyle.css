@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f1;
+    color: #123f35;
+}
+header {
+    background-color: #194b40;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    margin: 0;
+}
+header h3 {
+    margin: 0;
+}
+.main {
+    margin: 35px 5.5%;
+}
+.main > h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+.welcome {
+    font-size: 25px;
+    margin-top: 5px;
+}
+.dashboard-cards {
+    display: flex;
+    gap: 18px;
+    margin-top: 30px;
+}
+.courses {
+    background-color: #c5e9db;
+    flex: 1;
+    padding: 20px;
+    border-radius: 12px;
+}
+.pending-tasks {
+    background-color: #f7d7c2;
+    flex: 1;
+    padding: 20px;
+    border-radius: 12px;
+}
+.attendance {
+    background-color: #d9d5ef;
+    flex: 1;
+    padding: 20px;
+    border-radius: 12px;
+}
+.dashboard-cards h2 {
+    margin-top: 0;
+    font-size: 25px;
+}
+.dashboard-cards h1 {
+    font-size: 60px;
+    margin: 5px 0 0;
+}
+.upcoming-tasks {
+    background-color: white;
+    padding: 20px;
+    margin-top: 30px;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+}
+.upcoming-tasks h2 {
+    margin-top: 0;
+    font-size: 28px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 20px;
+}
+th {
+    background-color: #e0f2e5;
+    text-align: left;
+}
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #dddddd;
+}
+@media (max-width: 650px) {
+    .dashboard-cards {
+        flex-direction: column;
+    }
+    .main > h1 {
+        font-size: 32px;
+    }
+    table {
+        font-size: 14px;
+    }
+    th, td {
+        padding: 8px;
+    }
+}
